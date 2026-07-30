@@ -132,6 +132,8 @@ test.only('leads using pom2',async({page})=>{
     let companyname1=leadsdata.companyname+random_fun
 
     await lead.createlead1(firsstname1,lastname1,companyname1)
+    console.log("Hello");
+    
 
     //await lead.leads(leads.firstname,leads.lastname,leads.companyname)
     // await lead -> object name        
