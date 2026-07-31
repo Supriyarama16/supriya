@@ -86,7 +86,7 @@ await page.getByRole('button', {name: 'Save '}).first().click()
 await page.waitForTimeout(5000)
 })*/
 
-test.only("organisation", async ({page})=>{
+test("organisation", async ({page})=>{
     test.slow()
     let sign=new loginclass(page)
     await sign.launchurl(login.url)

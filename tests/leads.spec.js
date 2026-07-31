@@ -119,7 +119,7 @@ test('login using pom',async({page})=>{
     await signIn.loginCTA.click()
 })
 
-test.only('leads using pom2',async({page})=>{
+test('leads using pom2',async({page})=>{
     test.slow()
     let sign=new loginclass(page)
     await sign.launchurl(login.url) //lauchurl is method written in .js file

@@ -121,7 +121,7 @@ await page.locator('//img[@src="themes/softed/images/user.PNG"]').hover()
 
 })*/
 
-test.only('Invoice', async({page})=>{
+test('Invoice', async({page})=>{
   test.slow()
   let sign=new loginclass(page)
   await sign.launchurl(login.url)

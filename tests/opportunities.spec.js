@@ -85,7 +85,7 @@ if(valid===opname){
 
 })*/
 
-test.only('opp', async({page})=>{
+test('opp', async({page})=>{
     test.slow()
 let sign=new loginclass(page)
 await sign.launchurl(login.url)

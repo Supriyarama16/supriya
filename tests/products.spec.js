@@ -75,7 +75,7 @@ test.slow()
 })*/
 
 
-test.only('product', async({page})=>{
+test('product', async({page})=>{
     test.slow()
     let sign= new loginclass(page)
     await sign.launchurl(login.url)
