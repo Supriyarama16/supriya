@@ -20,7 +20,9 @@ constructor (page){
          this.logout=page.locator('//a[@href="index.php?module=Users&action=Logout"]')
 }
 async createsales1(subject,bill_street,ship_street,quantity){
+   await this.more.waitFor({ state: 'visible' });
    await this.more.hover()
+   await this.sales.waitFor({ state: 'visible' });
    await this.sales.click()
    await this.createsales.click()
    

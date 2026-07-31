@@ -20,7 +20,9 @@ export class Invoiceclass{
     }
 
     async createInvoice1(subject_1,bill_street_1,ship_street_1,quantity_1){
+        await this.more.waitFor({ state: 'visible' });
         await this.more.hover()
+        await this.invoice.waitFor({ state: 'visible' });
         await this.invoice.click()
         await this.clickcreateicon.click()
         await this.sub.fill(subject_1)

@@ -21,7 +21,9 @@ export class quotesclass{
         this.save=page.locator('(//input[@title="Save [Alt+S]"])[1]')
     }
 async createquotes1(subject,bill_street,ship_street,quantity){
+        await this.more.waitFor({ state: 'visible' });
    await this.more.hover()
+   await this.quotes.waitFor({ state: 'visible' });
    await this.quotes.click()
    await this.createquotes.click()
    await this.sub.fill(subject)
