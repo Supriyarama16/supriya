@@ -77,11 +77,11 @@ test('lead module', async({page})=>{
 await page.getByRole('Link',{name:'Leads'}).click()
 await page.getByRole('img',{name:'Create Lead...'}).click()
 await page.locator('//select[@name="salutationtype"]').selectOption({value: 'Ms.'})
-await page.locator('//input[@name="firstname"]').fill(leads.firstname)
-await page.locator('//input[@name="lastname"]').fill(leads.lastname)
+await page.locator('//input[@name="firstname"]').fill(leadsdata.firstname)
+await page.locator('//input[@name="lastname"]').fill(leadsdata.lastname)
 let lname=await page.locator('//input[@name="lastname"]').inputValue()
 console.log(lname);
-await page.locator('//input[@name="company"]').fill(leads.companyname) 
+await page.locator('//input[@name="company"]').fill(leadsdata.companyname) 
 let cname=await page.locator('//input[@name="company"]').inputValue()
 await page.getByRole('button',{name:'Save '}).first().click()
 

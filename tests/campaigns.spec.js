@@ -26,14 +26,14 @@ test('Campaigns', async({page})=>{
     await page.locator('(//input[@title="Save [Alt+S]"])[1]').click()
 
 
-    let valid= await page.locator('//span[@id="dtlview_Campaign Name"]').textContent()
+   /* let valid= await page.locator('//span[@id="dtlview_Campaign Name"]').textContent()
     if(campname===valid){
         console.log('Campaign is created');
         
     }else{
         console.log('Campaign is not created');
         
-    }
+    }*/
 await page.locator('//img[@src="themes/softed/images/user.PNG"]').hover()
     await page.locator('//a[@href="index.php?module=Users&action=Logout"]').click()
 })

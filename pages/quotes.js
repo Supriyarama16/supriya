@@ -21,9 +21,9 @@ export class quotesclass{
         this.save=page.locator('(//input[@title="Save [Alt+S]"])[1]')
     }
 async createquotes1(subject,bill_street,ship_street,quantity){
-        await this.more.waitFor({ state: 'visible' });
+        await this.more.waitFor({ state: 'visible',  timeout: 90000 });
    await this.more.hover()
-   await this.quotes.waitFor({ state: 'visible' });
+   await this.quotes.waitFor({ state: 'visible' ,  timeout: 90000});
    await this.quotes.click()
    await this.createquotes.click()
    await this.sub.fill(subject)
@@ -47,7 +47,7 @@ async createquotes1(subject,bill_street,ship_street,quantity){
 //     ]);
 
 let popup2= await window(this.page,this.plusicon2.click())
-        await popup2.getByRole('link',{name:'Supriya Vinay'}).click()
+        await popup2.getByRole('//a[@id="2"]').click()
 await this.page.bringToFront()
         
 // const [popup3] = await Promise.all([

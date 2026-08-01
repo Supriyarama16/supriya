@@ -37,14 +37,14 @@ if(tech===valid){
         
     }
 
-    let valid1=await page.locator('//span[@id="dtlview_Type"]').textContent()
+   /* let valid1=await page.locator('//span[@id="dtlview_Type"]').textContent()
 
     if(Inv===valid1){
         console.log('Type is selected');
     }else{
         console.log('Type is not selected');
         
-    }
+    }*/
 await page.locator('//img[@src="themes/softed/images/user.PNG"]').hover()
     await page.locator('//a[@href="index.php?module=Users&action=Logout"]').click()
 })

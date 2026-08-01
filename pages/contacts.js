@@ -12,6 +12,7 @@ export class contactsclass{
         this.plusicon=page.locator("(//img[@title='Select'])[1]")
        // this.title=page.locator('//input[@id="title"]')
         this.calendar=page.locator("//img[@id='jscal_trigger_birthday']")
+        this.backbutton=("(//td[text()='August, 2026']/ancestor::table//td[@class='button nav'])[2]")
         this.dob= page.locator("//td[text()='July, 2026']/ancestor::table//td[text()='15']")
        // this.dept= page.locator('//input[@id="department"]')
         this.save= page.locator('(//input[@title="Save [Alt+S]"])[1]')
@@ -37,6 +38,7 @@ export class contactsclass{
 
     //await this.title.fill(title)
     await this.calendar.click()
+    await this.backbutton.click()
     await this.dob.click()
     //await this.dept.fill(department)
     await this.save.click()

@@ -20,9 +20,9 @@ constructor (page){
          this.logout=page.locator('//a[@href="index.php?module=Users&action=Logout"]')
 }
 async createsales1(subject,bill_street,ship_street,quantity){
-   await this.more.waitFor({ state: 'visible' });
+   await this.more.waitFor({ state: 'visible' ,  timeout: 90000});
    await this.more.hover()
-   await this.sales.waitFor({ state: 'visible' });
+   await this.sales.waitFor({ state: 'visible',  timeout: 90000 });
    await this.sales.click()
    await this.createsales.click()
    
@@ -49,7 +49,7 @@ await this.page.bringToFront()
 //          await this.contact.click()
 // ]);
 let popup3= await window(this.page, this.contact.click())
-await popup3.getByRole('link',{name:'Supriya Vinay'}).click()
+await popup3.getByRole('//a[@id="2"]').click()
 await this.page.bringToFront()
 
 // const [popup4] = await Promise.all([

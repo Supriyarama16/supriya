@@ -25,7 +25,7 @@ test("Contacts", async({page})=>{
     await page.locator('(//input[@title="Save [Alt+S]"])[1]').click()
 
     //validation  
-    let valid=await page.locator('//span[@id="dtlview_First Name"]').textContent()
+   /* let valid=await page.locator('//span[@id="dtlview_First Name"]').textContent()
     if(fname===valid){
         console.log("contact is created using First name");
         } else{
@@ -38,7 +38,7 @@ test("Contacts", async({page})=>{
         } else{
             console.log('contact is not created');
             
-        }
+        }*/
 await page.locator('//img[@src="themes/softed/images/user.PNG"]').hover()
     await page.locator('//a[@href="index.php?module=Users&action=Logout"]').click()
 

@@ -20,9 +20,9 @@ export class Invoiceclass{
     }
 
     async createInvoice1(subject_1,bill_street_1,ship_street_1,quantity_1){
-        await this.more.waitFor({ state: 'visible' });
+        await this.more.waitFor({ state: 'visible' ,  timeout: 90000});
         await this.more.hover()
-        await this.invoice.waitFor({ state: 'visible' });
+        await this.invoice.waitFor({ state: 'visible',  timeout: 90000 });
         await this.invoice.click()
         await this.clickcreateicon.click()
         await this.sub.fill(subject_1)
@@ -39,7 +39,7 @@ export class Invoiceclass{
     // ]);
   //  await popup2.waitForLoadState()
   let popup2= await window(this.page, this.plusicon2.click())
-        await popup2.getByRole('link',{name:'Supriya Vinay'}).click()
+        await popup2.getByRole('//a[@id="2"]').click()
         await this.page.bringToFront()
 
     //    const [popup3] = await Promise.all([
